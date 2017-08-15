@@ -34,7 +34,7 @@ echo $permission->code; // 'articles.create'
 
 > The attribute is appended to the JSON string.
 
-## Assign to Groups
+## Assigning to Groups
 
 A single permission can be assigned to a group.
 
@@ -62,7 +62,7 @@ $permission->retractFrom($group);
 $permission->retractFrom('admins');
 ```
 
-## Assign to Users
+## Assigning to Users
 
 A permission can be granted to an individual user.
 
