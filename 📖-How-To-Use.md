@@ -26,3 +26,11 @@ Just add this line to your `AuthServiceProvider::register()` method:
 ```
 
 This way you can use Laravel's native `@can`, `@cannot` Blade directives, as well as `Gate::authorize()` and others.
+
+## Seeder
+
+There is also a seeder with sample data to give you an example of how you can use this package.
+
+```
+$ php artisan db:seed --class="Atorscho\Membership\DefaultSeeder"
+```
