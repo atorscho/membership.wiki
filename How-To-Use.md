@@ -24,3 +24,6 @@ Just add this line to your `AuthServiceProvider::register()` method:
 ``` php
 \Membership::registerGatePolicies();
 ```
+
+This way you can use Laravel's native `@can`, `@cannot` Blade directives, as well as `Gate::authorize()` and others.
+
