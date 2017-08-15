@@ -54,11 +54,46 @@ To add a new permission to the group, use the `Group::grantPermissions()` method
 
 ``` php
 // Permission model
-Group::grantPermissions($permission);
+$group->grantPermissions($permission);
 
 // Array of Permission models
-Group::grantPermissions([$permission, $permission2, $permission3]);
+$group->grantPermissions([$permission, $permission2, $permission3]);
 
 // Collection
-Group::grantPermissions($permissions]);
+$group->grantPermissions($permissions]);
+```
+
+The same way you can remove permissions from a group, using the `Group::losePermissions()` method:
+
+``` php
+// Permission model
+$group->losePermissions($permission);
+
+// Array of Permission models
+$group->losePermissions([$permission, $permission2, $permission3]);
+
+// Collection
+$group->losePermissions($permissions]);
+```
+
+### Assigning & Retracting Users
+
+You can assign a user to a group using the user ID or the user model instance:
+
+``` php
+// User ID
+$group->assign(2);
+
+// Model
+$group->assign($user)
+```
+
+For removing a user from a group, it is the same:
+
+``` php
+// User ID
+$group->retract(2);
+
+// Model
+$group->retract($user)
 ```
