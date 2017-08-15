@@ -1,3 +1,5 @@
+## Create a New Group
+
 To create a new group you need to provide at least one field: `name`.
 
 ``` php
