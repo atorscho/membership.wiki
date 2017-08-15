@@ -27,3 +27,38 @@ Just add this line to your `AuthServiceProvider::register()` method:
 
 This way you can use Laravel's native `@can`, `@cannot` Blade directives, as well as `Gate::authorize()` and others.
 
+## Groups
+
+To create a new group you need to provide at least one field: `name`.
+
+``` php
+Group::create([
+    'name' => 'Premium Members'
+]);
+```
+
+The `handle` is filled automatically using the kebab-case (`premium-members`).
+
+At the moment a group has these columns:
+- `name` _(required)_
+- `handle`
+- `open_tag` - e.g. `'<span style="font-weight: bold; color: mediumpurple">'`
+- `close_tag` - e.g. `'</span>'`
+- `limit` - an indicator of group's maximum size
+- `public` - whether anybody can join the group
+
+
+### Granting & Losing Permissions
+
+To add a new permission to the group, use the `Group::grantPermissions()` method:
+
+``` php
+// Permission model
+Group::grantPermissions($permission);
+
+// Array of Permission models
+Group::grantPermissions([$permission, $permission2, $permission3]);
+
+// Collection
+Group::grantPermissions($permissions]);
+```
