@@ -75,3 +75,9 @@ $group->retract(2);
 // Model
 $group->retract($user);
 ```
+
+### Leaders
+
+If you are familiar with vBulletin and its system of user group, you will understand this part.
+
+If a group is `public`, a user may apply to it. And only a group leader has an ability to accept or reject applications to his group.
