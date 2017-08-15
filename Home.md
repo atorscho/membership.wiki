@@ -11,4 +11,4 @@ Welcome to the membership wiki!
     5. [Membershipable](Membershipable)
     6. [Groups](Groups)
     7. [Permissions](Permissions)
-3. [Helpers][Helpers]
+3. [Helpers](Helpers)
