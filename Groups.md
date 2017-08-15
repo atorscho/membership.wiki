@@ -81,3 +81,8 @@ $group->retract($user);
 If you are familiar with vBulletin and its system of user group, you will understand this part.
 
 If a group is `public`, a user may apply to it. And only a group leader has an ability to accept or reject applications to his group.
+
+You have three methods for this feature. All three methods accept a user ID or a user model instance:
+- `Group::addLeader($user)`
+- `Group::removeLeader($user)`
+- `Group::hasLeader($user)`
