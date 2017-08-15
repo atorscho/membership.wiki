@@ -26,16 +26,3 @@ Just add this line to your `AuthServiceProvider::register()` method:
 ```
 
 This way you can use Laravel's native `@can`, `@cannot` Blade directives, as well as `Gate::authorize()` and others.
-
-## Membershipable
-
-Include this trait in your `User` model to gain access to various methods. See the [API](API).
-
-``` php
-class User
-{
-    use \Atorscho\Membership\Membershipable;
-
-    // ...
-}
-```
