@@ -6,5 +6,6 @@ Welcome to the membership wiki!
 2. [How To Use](How-To-Use)
 
     1. [Groups](Groups)
+    2. [Permissions](Permissions)
 
 3. [API](API)
