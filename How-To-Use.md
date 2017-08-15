@@ -44,9 +44,18 @@ At the moment a group has these columns:
 - `handle`
 - `open_tag` - e.g. `'<span style="font-weight: bold; color: mediumpurple">'`
 - `close_tag` - e.g. `'</span>'`
-- `limit` - an indicator of group's maximum size
+- `limit` - an indicator of group's maximum size. 0 disables the limit. Use `Group::limitExceeded()` method.
 - `public` - whether anybody can join the group
 
+### Formatted Name
+
+To get group's formatted name using its `open_tag` and `close_tag` columns, use the custom accessor:
+
+``` blade
+{{ $group->formatted_name }}
+```
+
+> The accessor is also appended to the JSON string (using the `$appends` property).
 
 ### Granting & Losing Permissions
 
@@ -85,7 +94,7 @@ You can assign a user to a group using the user ID or the user model instance:
 $group->assign(2);
 
 // Model
-$group->assign($user)
+$group->assign($user);
 ```
 
 For removing a user from a group, it is the same:
@@ -95,5 +104,8 @@ For removing a user from a group, it is the same:
 $group->retract(2);
 
 // Model
-$group->retract($user)
+$group->retract($user);
 ```
+
+## Permissions
+
