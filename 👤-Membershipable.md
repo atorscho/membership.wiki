@@ -11,6 +11,16 @@ class User
 }
 ```
 
+## Formatting the Name
+
+This trait includes a custom accessor for formatting user's name:
+
+``` blade
+{{ $user->formatted_name }}
+```
+
+It uses user's primary group tags to format. If the user has no primary group, the accessor will simply return his name.
+
 ## API
 
 ##### `grantPermissions(array|Permission|Collection|string $permissions): void`
