@@ -15,6 +15,14 @@ When registering the package's service provider in the `config/app.php` file, it
 
 It contains some helpful method shortcuts.
 
+## Configuration
+
+Make sure you publish and adapt package's configuration to your needs:
+
+```
+$ php artisan vendor:publish --provider="Atorscho\Membership\MembershipServiceProvider" --tag="config"
+```
+
 ## Laravel Authorization (Gate)
 
 The package also gives a possibility to register all permissions using Laravel's own authorization system (via the Gate class).
